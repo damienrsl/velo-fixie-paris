@@ -1,9 +1,12 @@
 {
  "titre": "Un pignon, 800 €, Paris",
  "chapo": "Fixie ou single speed ? Les vélos qui tiennent dans ton budget, les marques à connaître, où les voir à Paris, et les deux choses à savoir avant de payer.",
- "meta": "Rapport · 2 décembre 2026 · 5 min de lecture",
+ "meta": "Rapport · 2 décembre 2026 · 6 min de lecture",
  "img": "img/",
- "photo_une": {"src": "fixie-1.jpg", "cap": "Un pignon, une chaîne, pas de dérailleur : rien de plus simple, rien de plus exposé"},
+ "photo_une": {
+  "src": "fixie-1.jpg",
+  "cap": "Un pignon, une chaîne, pas de dérailleur : rien de plus simple, rien de plus exposé"
+ },
  "hook": "Le fixie, c'est le style. Le single speed, c'est Paris.",
  "chapitres": [
   {
@@ -13,8 +16,14 @@
     "Le fixie a un pignon fixe : la roue entraîne les pédales, tu ne peux jamais arrêter de pédaler, et tu ralentis avec les jambes. Le single speed a une roue libre : une seule vitesse aussi, mais tu peux laisser filer en descente et freiner comme sur n'importe quel vélo.",
     "Presque tous les vélos de ce rapport ont un moyeu flip-flop : un pignon fixe d'un côté, une roue libre de l'autre. Tu retournes la roue en cinq minutes. Tu n'as donc pas à trancher aujourd'hui : tu achètes le vélo, et tu essaies les deux."
    ],
-   "chiffre": {"v": "2", "t": "freins obligatoires sur tout vélo en France (Code de la route, art. R315-3). Un fixie sans frein est hors la loi."},
-   "photo": {"src": "fixie-2.jpg", "cap": "Pignon fixe ou roue libre : la différence tient dans le moyeu arrière"},
+   "chiffre": {
+    "v": "2",
+    "t": "freins obligatoires sur tout vélo en France (Code de la route, art. R315-3). Un fixie sans frein est hors la loi."
+   },
+   "photo": {
+    "src": "fixie-2.jpg",
+    "cap": "Pignon fixe ou roue libre : la différence tient dans le moyeu arrière"
+   },
    "note": "Feux, piétons, pavés : commence en roue libre avec deux freins. Le pignon fixe se garde pour quand le vélo est déjà une habitude."
   },
   {
@@ -24,8 +33,34 @@
     "Trois matières se partagent le marché. L'acier hi-ten des vélos à 300 € pèse lourd. L'acier chromoly (4130, Reynolds, Columbus) est le classique : plus fin, plus vivant, autour de 10 kg. L'aluminium descend sous 9 kg, et une fourche carbone fait encore gagner 300 à 400 g.",
     "Un fixie n'a rien d'autre que son cadre, ses roues et sa transmission. À 800 €, le plus léger du marché passe sous 8 kg : c'est le poids d'un vélo de route."
    ],
-   "chiffre": {"v": "8 kg", "t": "la barre que seuls les cadres aluminium franchissent dans ce budget."},
-   "tableau": {"cols": ["Cadre", "Poids"], "rows": [["Acier hi-ten", "11 à 12 kg"], ["Chromoly", "9,5 à 10,5 kg"], ["Aluminium", "8 à 9,5 kg"], ["Alu + carbone", "moins de 8 kg"]]}
+   "chiffre": {
+    "v": "8 kg",
+    "t": "la barre que seuls les cadres aluminium franchissent dans ce budget."
+   },
+   "tableau": {
+    "cols": [
+     "Cadre",
+     "Poids"
+    ],
+    "rows": [
+     [
+      "Acier hi-ten",
+      "11 à 12 kg"
+     ],
+     [
+      "Chromoly",
+      "9,5 à 10,5 kg"
+     ],
+     [
+      "Aluminium",
+      "8 à 9,5 kg"
+     ],
+     [
+      "Alu + carbone",
+      "moins de 8 kg"
+     ]
+    ]
+   }
   },
   {
    "titre": "Braquet",
@@ -34,7 +69,10 @@
     "Avec un seul pignon, le rapport plateau/pignon fixe tout : la vitesse de croisière, l'effort au feu rouge, la pente que tu peux encore monter. Paris est plutôt plat, mais Montmartre, Belleville et le vent de face existent.",
     "Les vélos sortent de boîte autour de 46 dents devant et 16 derrière : tu roules à 25-30 km/h sans mouliner et tu passes les côtes douces. Si tu habites en haut d'une butte, demande un pignon de 17 ou 18 dents : quelques euros, cinq minutes de montage."
    ],
-   "chiffre": {"v": "46", "t": "dents devant, 16 derrière : le braquet passe-partout pour Paris. Un avis, pas une norme."},
+   "chiffre": {
+    "v": "46",
+    "t": "dents devant, 16 derrière : le braquet passe-partout pour Paris. Un avis, pas une norme."
+   },
    "citation": "Une seule vitesse, donc une seule décision."
   },
   {
@@ -43,21 +81,87 @@
    "paras": [
     "Prix relevés le 2 décembre 2026 chez Santafixie (Barcelone, livre en France) et Decathlon ; poids annoncés par les marques en taille moyenne. Les prix bougent de 50 à 100 € selon les promos."
    ],
-   "chiffre": {"v": "700 €", "t": "le FabricBike Aero chez Decathlon : 7,95 kg, le plus léger du budget."},
+   "chiffre": {
+    "v": "700 €",
+    "t": "le FabricBike Aero chez Decathlon : 7,95 kg, le plus léger du budget."
+   },
    "cartes_col": "Vélo",
    "cartes": [
-    {"titre": "FabricBike Aero", "lignes": [["Prix", "700 €"], ["Poids", "7,95 kg"]]},
-    {"titre": "FabricBike Light", "lignes": [["Prix", "550 €"], ["Poids", "≈ 8,5 kg"]]},
-    {"titre": "State 6061 Black Label v3", "lignes": [["Prix", "≈ 800 €"], ["Poids", "8,3 kg"]]},
-    {"titre": "Santafixie Raval 30", "lignes": [["Prix", "589 €"], ["Poids", "9,5 kg"]]}
+    {
+     "titre": "FabricBike Aero",
+     "lignes": [
+      [
+       "Prix",
+       "700 €"
+      ],
+      [
+       "Poids",
+       "7,95 kg"
+      ]
+     ]
+    },
+    {
+     "titre": "FabricBike Light",
+     "lignes": [
+      [
+       "Prix",
+       "550 €"
+      ],
+      [
+       "Poids",
+       "≈ 8,5 kg"
+      ]
+     ]
+    },
+    {
+     "titre": "State 6061 Black Label v3",
+     "lignes": [
+      [
+       "Prix",
+       "≈ 800 €"
+      ],
+      [
+       "Poids",
+       "8,3 kg"
+      ]
+     ]
+    },
+    {
+     "titre": "Santafixie Raval 30",
+     "lignes": [
+      [
+       "Prix",
+       "589 €"
+      ],
+      [
+       "Poids",
+       "9,5 kg"
+      ]
+     ]
+    }
    ],
    "liste": [
-    {"titre": "FabricBike Aero", "texte": "Aluminium 6061 et fourche carbone, 699,99 € chez Decathlon (799,99 € chez Santafixie). Marque de Madrid, look de vélo de piste, cinq couleurs. Le plus léger de tout le rapport."},
-    {"titre": "FabricBike Light", "texte": "Même cadre alu sans la fourche carbone, 549,99 € chez Decathlon ; 8,45 kg annoncés pour la version Pro. Le meilleur rapport poids/prix, avec une finition plus simple."},
-    {"titre": "State 6061 Black Label v3", "texte": "La référence du fixie design : alu, 8,3 kg, dizaines de coloris, 849 $ aux États-Unis et 643 £ au Royaume-Uni. Prix en euros à demander à L'Hirondelle, référencé revendeur State à Paris."},
-    {"titre": "Santafixie Raval", "texte": "La marque maison de Santafixie : alu 6061, 9,5 kg en jantes 30 mm, 589 €. Le look le plus épuré pour le prix, moyeu flip-flop, très répandu en Europe."}
+    {
+     "titre": "FabricBike Aero",
+     "texte": "Aluminium 6061 et fourche carbone, 699,99 € chez Decathlon (799,99 € chez Santafixie). Marque de Madrid, look de vélo de piste, cinq couleurs. Le plus léger de tout le rapport."
+    },
+    {
+     "titre": "FabricBike Light",
+     "texte": "Même cadre alu sans la fourche carbone, 549,99 € chez Decathlon ; 8,45 kg annoncés pour la version Pro. Le meilleur rapport poids/prix, avec une finition plus simple."
+    },
+    {
+     "titre": "State 6061 Black Label v3",
+     "texte": "La référence du fixie design : alu, 8,3 kg, dizaines de coloris, 849 $ aux États-Unis et 643 £ au Royaume-Uni. Prix en euros à demander à L'Hirondelle, référencé revendeur State à Paris."
+    },
+    {
+     "titre": "Santafixie Raval",
+     "texte": "La marque maison de Santafixie : alu 6061, 9,5 kg en jantes 30 mm, 589 €. Le look le plus épuré pour le prix, moyeu flip-flop, très répandu en Europe."
+    }
    ],
-   "photo": {"src": "fixie-3.jpg", "cap": "Cadre fin, jantes hautes : le look piste que vise l'aluminium"}
+   "photo": {
+    "src": "fixie-3.jpg",
+    "cap": "Cadre fin, jantes hautes : le look piste que vise l'aluminium"
+   }
   },
   {
    "titre": "L'acier",
@@ -65,19 +169,82 @@
    "paras": [
     "L'acier chromoly absorbe les pavés et vieillit bien ; il se répare, se repeint, se revend. Il pèse un kilo de plus que l'aluminium au même prix : c'est le prix du charme."
    ],
-   "chiffre": {"v": "749 €", "t": "le Fuji Feather, acier Reynolds, le plus beau des classiques. Souvent en rupture de taille."},
+   "chiffre": {
+    "v": "749 €",
+    "t": "le Fuji Feather, acier Reynolds, le plus beau des classiques. Souvent en rupture de taille."
+   },
    "cartes_col": "Vélo",
    "cartes": [
-    {"titre": "Cinelli Gazzetta", "lignes": [["Prix", "801 €"], ["Poids", "≈ 9,5 kg"]]},
-    {"titre": "Fuji Feather", "lignes": [["Prix", "749 €"], ["Poids", "9,9 kg"]]},
-    {"titre": "State 4130 Core Line", "lignes": [["Prix", "480 €"], ["Poids", "≈ 9,9 kg"]]},
-    {"titre": "Decathlon Elops Speed 500", "lignes": [["Prix", "299 €"], ["Poids", "11,5 kg"]]}
+    {
+     "titre": "Cinelli Gazzetta",
+     "lignes": [
+      [
+       "Prix",
+       "801 €"
+      ],
+      [
+       "Poids",
+       "≈ 9,5 kg"
+      ]
+     ]
+    },
+    {
+     "titre": "Fuji Feather",
+     "lignes": [
+      [
+       "Prix",
+       "749 €"
+      ],
+      [
+       "Poids",
+       "9,9 kg"
+      ]
+     ]
+    },
+    {
+     "titre": "State 4130 Core Line",
+     "lignes": [
+      [
+       "Prix",
+       "480 €"
+      ],
+      [
+       "Poids",
+       "≈ 9,9 kg"
+      ]
+     ]
+    },
+    {
+     "titre": "Decathlon Elops Speed 500",
+     "lignes": [
+      [
+       "Prix",
+       "299 €"
+      ],
+      [
+       "Poids",
+       "11,5 kg"
+      ]
+     ]
+    }
    ],
    "liste": [
-    {"titre": "Cinelli Gazzetta", "texte": "L'italien : acier Columbus, environ 9,5 kg, 801 € en promo chez Santafixie (890 € plein tarif). Le plus beau nom, pas le plus léger."},
-    {"titre": "Fuji Feather", "texte": "Acier Reynolds 520, 9,9 kg, 749 € chez Santafixie. Lignes fines, couleurs sobres, flip-flop ; beaucoup de tailles en rupture."},
-    {"titre": "State 4130 Core Line", "texte": "Le best-seller de State : chromoly, 479,99 € chez Santafixie, environ 9,9 kg. Un kilo de plus que le Black Label, mais solide et personnalisable."},
-    {"titre": "Decathlon Elops Speed 500", "texte": "299 €, acier hi-ten, 11,5 kg, flip-flop, 44×18. Ni léger ni rapide, mais le vélo pour tester le single speed sans peur du vol."}
+    {
+     "titre": "Cinelli Gazzetta",
+     "texte": "L'italien : acier Columbus, environ 9,5 kg, 801 € en promo chez Santafixie (890 € plein tarif). Le plus beau nom, pas le plus léger."
+    },
+    {
+     "titre": "Fuji Feather",
+     "texte": "Acier Reynolds 520, 9,9 kg, 749 € chez Santafixie. Lignes fines, couleurs sobres, flip-flop ; beaucoup de tailles en rupture."
+    },
+    {
+     "titre": "State 4130 Core Line",
+     "texte": "Le best-seller de State : chromoly, 479,99 € chez Santafixie, environ 9,9 kg. Un kilo de plus que le Black Label, mais solide et personnalisable."
+    },
+    {
+     "titre": "Decathlon Elops Speed 500",
+     "texte": "299 €, acier hi-ten, 11,5 kg, flip-flop, 44×18. Ni léger ni rapide, mais le vélo pour tester le single speed sans peur du vol."
+    }
    ]
   },
   {
@@ -87,15 +254,42 @@
     "Le marché du pignon unique est tenu par des petites marques, pas par Decathlon ou Trek. Elles vendent en ligne ou par deux ou trois revendeurs par pays, et la plupart sont espagnoles, américaines ou allemandes."
    ],
    "liste": [
-    {"titre": "State Bicycle Co (Tempe, Arizona)", "texte": "le fixie lifestyle : 4130 Core Line en acier, 6061 Black Label en alu, collabs et coloris à chaque saison."},
-    {"titre": "FabricBike (Madrid)", "texte": "le roi du rapport prix : alu léger dès 550 €, vendu via Decathlon et Santafixie."},
-    {"titre": "Santafixie (Barcelone)", "texte": "la plus grande boutique européenne du fixie, et sa marque Raval ; livraison en France."},
-    {"titre": "Cinelli (Milan)", "texte": "l'héritage de la piste : Gazzetta, Vigorelli, Tipo Pista, Mash. Le nom qui fait tourner les têtes."},
-    {"titre": "Fuji (Japon, États-Unis)", "texte": "le Feather, classique acier depuis quinze ans."},
-    {"titre": "Finna Cycles (Espagne)", "texte": "fixies de ville, le Velodrome à 795 €."},
-    {"titre": "Dolan (Royaume-Uni)", "texte": "le Pre Cursa, cadre alu de piste à 449 £ ; douane et TVA en plus depuis le Brexit."},
-    {"titre": "Au-dessus de 800 €", "texte": "8bar (Berlin, environ 1 325 €), Dosnoventa (Barcelone), BLB Brick Lane Bikes (Londres, La Piovra) et Schindelhauer (Berlin) : le Viktor, 8,4 kg, courroie carbone, 1 795 €. L'objet design absolu, pour plus tard."},
-    {"titre": "Disparus", "texte": "le Bombtrack Oxbridge n'apparaît plus au catalogue et le Genesis Flyer est arrêté : si tu les vois, c'est de l'occasion."}
+    {
+     "titre": "State Bicycle Co (Tempe, Arizona)",
+     "texte": "le fixie lifestyle : 4130 Core Line en acier, 6061 Black Label en alu, collabs et coloris à chaque saison."
+    },
+    {
+     "titre": "FabricBike (Madrid)",
+     "texte": "le roi du rapport prix : alu léger dès 550 €, vendu via Decathlon et Santafixie."
+    },
+    {
+     "titre": "Santafixie (Barcelone)",
+     "texte": "la plus grande boutique européenne du fixie, et sa marque Raval ; livraison en France."
+    },
+    {
+     "titre": "Cinelli (Milan)",
+     "texte": "l'héritage de la piste : Gazzetta, Vigorelli, Tipo Pista, Mash. Le nom qui fait tourner les têtes."
+    },
+    {
+     "titre": "Fuji (Japon, États-Unis)",
+     "texte": "le Feather, classique acier depuis quinze ans."
+    },
+    {
+     "titre": "Finna Cycles (Espagne)",
+     "texte": "fixies de ville, le Velodrome à 795 €."
+    },
+    {
+     "titre": "Dolan (Royaume-Uni)",
+     "texte": "le Pre Cursa, cadre alu de piste à 449 £ ; douane et TVA en plus depuis le Brexit."
+    },
+    {
+     "titre": "Au-dessus de 800 €",
+     "texte": "8bar (Berlin, environ 1 325 €), Dosnoventa (Barcelone), BLB Brick Lane Bikes (Londres, La Piovra) et Schindelhauer (Berlin) : le Viktor, 8,4 kg, courroie carbone, 1 795 €. L'objet design absolu, pour plus tard."
+    },
+    {
+     "titre": "Disparus",
+     "texte": "le Bombtrack Oxbridge n'apparaît plus au catalogue et le Genesis Flyer est arrêté : si tu les vois, c'est de l'occasion."
+    }
    ]
   },
   {
@@ -105,12 +299,27 @@
     "Un fixie s'achète à sa taille : un cadre trop grand, et tu perds la vivacité qui fait tout l'intérêt du vélo. Essaie au moins un modèle en boutique avant de commander en ligne."
    ],
    "liste": [
-    {"titre": "L'Hirondelle Bike Shop, 103 rue Blomet (15e)", "texte": "référencé revendeur State Bicycle à Paris, single speed et occasion. Horaires à vérifier avant d'y aller."},
-    {"titre": "En Selle Marcel, 40 rue Tiquetonne (2e)", "texte": "vintage et fixie depuis 2010, aujourd'hui dans le groupe Lepape ; c'est là que tu verras un Schindelhauer en vrai."},
-    {"titre": "Pastel Cycles, 4 rue Richer (9e)", "texte": "vélos urbains, dont un single speed maison ; pour comparer avec un vélo de ville classique."},
-    {"titre": "En ligne", "texte": "Santafixie.com (prix en euros, stock à jour) et Decathlon.fr (FabricBike, Santafixie Raval, retrait en magasin)."}
+    {
+     "titre": "L'Hirondelle Bike Shop, 103 rue Blomet (15e)",
+     "texte": "référencé revendeur State Bicycle à Paris, single speed et occasion. Horaires à vérifier avant d'y aller."
+    },
+    {
+     "titre": "En Selle Marcel, 40 rue Tiquetonne (2e)",
+     "texte": "vintage et fixie depuis 2010, aujourd'hui dans le groupe Lepape ; c'est là que tu verras un Schindelhauer en vrai."
+    },
+    {
+     "titre": "Pastel Cycles, 4 rue Richer (9e)",
+     "texte": "vélos urbains, dont un single speed maison ; pour comparer avec un vélo de ville classique."
+    },
+    {
+     "titre": "En ligne",
+     "texte": "Santafixie.com (prix en euros, stock à jour) et Decathlon.fr (FabricBike, Santafixie Raval, retrait en magasin)."
+    }
    ],
-   "photo": {"src": "velib.jpg", "cap": "Le Vélib' : l'autre option si tu roules moins de trois jours par semaine"}
+   "photo": {
+    "src": "velib.jpg",
+    "cap": "Le Vélib' : l'autre option si tu roules moins de trois jours par semaine"
+   }
   },
   {
    "titre": "Le vol",
@@ -119,24 +328,137 @@
     "9 614 vélos ont été déclarés volés à Paris en 2025 (préfecture de police, via Le Bonbon). Seuls 2 à 3 % des vélos non marqués reviennent à leur propriétaire (FUB). Un fixie à 800 € se revend en dix minutes : c'est une cible.",
     "La règle : un antivol en U à 15 % du prix du vélo, le cadre et une roue attachés à un point fixe, et le marquage Bicycode, obligatoire à l'achat d'un neuf depuis 2021. Un deuxième antivol pour la roue avant si le vélo dort dehors."
    ],
-   "chiffre": {"v": "15 %", "t": "du prix du vélo dans l'antivol : 120 € pour un vélo à 800 €."},
-   "photo": {"src": "fixie-bleu.jpg", "cap": "Un fixie attaché dans la rue : la cible la plus facile de Paris"},
+   "chiffre": {
+    "v": "15 %",
+    "t": "du prix du vélo dans l'antivol : 120 € pour un vélo à 800 €."
+   },
+   "photo": {
+    "src": "fixie-bleu.jpg",
+    "cap": "Un fixie attaché dans la rue : la cible la plus facile de Paris"
+   },
    "note": "Si le vélo dort dans la rue toutes les nuits, prends le Decathlon ou une occasion : la perte fait moins mal."
   },
   {
-   "titre": "Avis",
-   "accroche": "Ce que je ferais à ta place, et le contre-argument d'abord.",
+   "titre": "Antivol",
+   "accroche": "Aucun antivol n'arrête tout le monde ; trois tiennent face à la disqueuse.",
    "paras": [
-    "Le contre-argument : si tu es à Paris moins de trois jours par semaine, ou si le vélo dort dans la rue, un neuf à 800 € est un mauvais achat. Un single speed d'occasion se trouve entre 200 et 300 € sur Leboncoin, et un Vélib' volé n'est pas ton problème.",
-    "Si tu roules régulièrement et que le vélo dort dedans : single speed à moyeu flip-flop, deux freins, cadre aluminium. Mon ordre : FabricBike Aero (le plus léger, 700 €), State Black Label v3 (le plus beau, à essayer chez L'Hirondelle), Santafixie Raval (le plus sage, 589 €). Il te reste 100 € pour l'antivol."
+    "Un U classique, même certifié Sold Secure Diamond, tient face au pied-de-biche et à la pince, pas à la meuleuse : un test a coupé un Litelok Core Plus en 49 secondes. Depuis 2023, une nouvelle génération use les disques au lieu de les subir : Litelok X1, Hiplok D1000, Abus Granit Super Extreme 2500. Il faut plus de quatre minutes et deux disques pour en venir à bout.",
+    "Ton vélo dort dedans : l'antivol sert aux arrêts en ville, course, salle, soirée. Le Litelok X1 est le compromis : anti-disqueuse, Sold Secure Diamond vélo et moto, ART 4, 1,7 kg, 179 €. Le Hiplok D1000 tient encore plus longtemps, mais 1,9 kg et 279 à 297 €. L'Abus 2500 est le plus massif : 2,2 kg, 254 à 300 €."
+   ],
+   "chiffre": {
+    "v": "179 €",
+    "t": "le Litelok X1 : résiste à la disqueuse, 1,7 kg. Mon choix pour un vélo qui dort dedans."
+   },
+   "cartes_col": "Antivol",
+   "cartes": [
+    {
+     "titre": "Litelok X1",
+     "lignes": [
+      [
+       "Prix",
+       "179 €"
+      ],
+      [
+       "Poids",
+       "1,7 kg"
+      ]
+     ]
+    },
+    {
+     "titre": "Hiplok D1000",
+     "lignes": [
+      [
+       "Prix",
+       "279 €"
+      ],
+      [
+       "Poids",
+       "1,9 kg"
+      ]
+     ]
+    },
+    {
+     "titre": "Abus Granit Super Extreme 2500",
+     "lignes": [
+      [
+       "Prix",
+       "254 €"
+      ],
+      [
+       "Poids",
+       "2,2 kg"
+      ]
+     ]
+    },
+    {
+     "titre": "Kryptonite NY Fahgettaboudit Mini",
+     "lignes": [
+      [
+       "Prix",
+       "≈ 100 €"
+      ],
+      [
+       "Poids",
+       "2 kg"
+      ]
+     ]
+    }
    ],
    "etapes": [
-    {"titre": "Réponds à trois questions", "texte": "Combien de jours par semaine ? Où dort le vélo ? Quelle est ta plus grosse côte ?"},
-    {"titre": "Essaie une taille", "texte": "Chez L'Hirondelle ou En Selle Marcel, même si tu commandes ailleurs ensuite."},
-    {"titre": "Commande avec l'antivol", "texte": "Vélo, U et marquage le même jour. Pas d'antivol, pas de vélo."}
+    {
+     "titre": "Attache cadre et roue arrière",
+     "texte": "Dans le U, à un arceau ancré au sol, le moins d'espace vide possible dans l'anse."
+    },
+    {
+     "titre": "Marque-le",
+     "texte": "Bicycode à l'achat (obligatoire sur un neuf), numéro de cadre noté dans ton téléphone."
+    },
+    {
+     "titre": "Cache un AirTag",
+     "texte": "Sous la selle ou dans la potence : pour retrouver, pas pour empêcher."
+    },
+    {
+     "titre": "Assure-le si tu veux",
+     "texte": "Les assureurs exigent un antivol FUB 2 roues ou SRA : vérifie la liste avant d'acheter le U."
+    }
+   ]
+  },
+  {
+   "titre": "Avis",
+   "accroche": "Tes réponses lèvent le contre-argument : transport principal, vélo dedans.",
+   "paras": [
+    "Un neuf à 800 € se justifie quand le vélo roule tous les jours et dort dans ta chambre ou ton hall. Le vrai poste qui reste, c'est l'antivol : compte 179 € de plus pour le Litelok X1, ou prends un vélo moins cher pour tout tenir dans 800 €.",
+    "Mon ordre : State 6061 Black Label v3 (≈ 800 €, 8,3 kg, le plus beau, passe des pneus jusqu'à 38 mm pour les pavés, à essayer chez L'Hirondelle), FabricBike Aero (699,99 €, 7,95 kg, le plus léger), Santafixie Raval (589 €, 9,5 kg, le plus sage : avec le X1, tu restes sous 800 €)."
    ],
-   "photo": {"src": "ulock.jpg", "cap": "Cadre et roue arrière dans le U, câble sur la roue avant : la bonne prise"},
-   "quiz": {"q": "Tu veux le plus léger sous 800 € : lequel ?", "options": ["State 4130 Core Line", "FabricBike Aero", "Cinelli Gazzetta"], "bonne": 1, "ok": "7,95 kg, fourche carbone, 700 € : oui.", "ko": "Non : les cadres acier restent au-dessus de 9 kg."}
+   "etapes": [
+    {
+     "titre": "Essaie une taille",
+     "texte": "Chez L'Hirondelle (State) ou En Selle Marcel, même si tu commandes ailleurs."
+    },
+    {
+     "titre": "Vélo et antivol le même jour",
+     "texte": "Pas de U, pas de vélo : le premier arrêt en ville se fait avec le Litelok."
+    },
+    {
+     "titre": "Marquage et AirTag",
+     "texte": "Bicycode à l'achat, AirTag caché, numéro de cadre dans ton téléphone."
+    }
+   ],
+   "photo": {
+    "src": "ulock.jpg",
+    "cap": "Cadre et roue arrière dans le U, câble sur la roue avant : la bonne prise"
+   },
+   "quiz": {
+    "q": "Tu veux le plus léger sous 800 € : lequel ?",
+    "options": [
+     "State 4130 Core Line",
+     "FabricBike Aero",
+     "Cinelli Gazzetta"
+    ],
+    "bonne": 1,
+    "ok": "7,95 kg, fourche carbone, 700 € : oui.",
+    "ko": "Non : les cadres acier restent au-dessus de 9 kg."
+   }
   },
   {
    "titre": "Liens",
@@ -145,10 +467,26 @@
     "Tout ce qui est chiffré ici a été relevé le 2 décembre 2026 ; un prix de vélo change avec les promos, vérifie avant de payer."
    ],
    "liste": [
-    {"titre": "Prix", "texte": "santafixie.com (collection fixie), decathlon.fr (FabricBike, Raval), statebicycle.com (États-Unis et Royaume-Uni), cinelli-milano.com, dolan-bikes.com, schindelhauerbikes.com."},
-    {"titre": "Poids", "texte": "fiches constructeurs et revendeurs : State (Black Label v3), YPC (FabricBike), Santafixie (Raval, Feather), Probikeshop (Gazzetta), Simple Bike Store (4130)."},
-    {"titre": "Loi et vol", "texte": "Code de la route, art. R315-3 ; DGCCRF ; Le Bonbon d'après la préfecture de police (2025) ; FUB ; France Vélo Tourisme (règle des 15 %)."},
-    {"titre": "Photos", "texte": "Anna Frodesiak (CC0), Pfctdayelise (CC BY-SA 2.5), WrS.tm.pl (domaine public), Chabe01 (CC BY-SA 4.0), via Wikimedia Commons."}
+    {
+     "titre": "Prix",
+     "texte": "santafixie.com (collection fixie), decathlon.fr (FabricBike, Raval), statebicycle.com (États-Unis et Royaume-Uni), cinelli-milano.com, dolan-bikes.com, schindelhauerbikes.com."
+    },
+    {
+     "titre": "Poids",
+     "texte": "fiches constructeurs et revendeurs : State (Black Label v3), YPC (FabricBike), Santafixie (Raval, Feather), Probikeshop (Gazzetta), Simple Bike Store (4130)."
+    },
+    {
+     "titre": "Loi et vol",
+     "texte": "Code de la route, art. R315-3 ; DGCCRF ; Le Bonbon d'après la préfecture de police (2025) ; FUB ; France Vélo Tourisme (règle des 15 %)."
+    },
+    {
+     "titre": "Antivols",
+     "texte": "fr.litelok.com (X1, 179 €), Transition Vélo (tests X1, D1000, Abus 2500), Cycling Weekly et BikeRadar (X1 à la disqueuse), fiche Abus, Lecyclo, Materiel-velo, Bike-Discount ; data.gouv.fr et FUB pour le label 2 roues."
+    },
+    {
+     "titre": "Photos",
+     "texte": "Anna Frodesiak (CC0), Pfctdayelise (CC BY-SA 2.5), WrS.tm.pl (domaine public), Chabe01 (CC BY-SA 4.0), via Wikimedia Commons."
+    }
    ]
   }
  ],
