@@ -151,7 +151,7 @@
     },
     {
      "titre": "State 6061 Black Label v3",
-     "texte": "La référence du fixie design : alu, 8,3 kg, dizaines de coloris, 849 $ aux États-Unis et 643 £ au Royaume-Uni. Prix en euros à demander à L'Hirondelle, référencé revendeur State à Paris."
+     "texte": "La référence du fixie design : alu, 8,3 kg, dizaines de coloris, 749,99 $ sur statebicycle.com, droits et taxes payés à la commande (compte autour de 800 € livré, estimation). Aucun revendeur trouvé à Paris."
     },
     {
      "titre": "Santafixie Raval",
@@ -294,14 +294,14 @@
   },
   {
    "titre": "Paris",
-   "accroche": "Trois adresses pour voir, toucher, essayer.",
+   "accroche": "Deux adresses pour voir et toucher, le reste en ligne.",
    "paras": [
     "Un fixie s'achète à sa taille : un cadre trop grand, et tu perds la vivacité qui fait tout l'intérêt du vélo. Essaie au moins un modèle en boutique avant de commander en ligne."
    ],
    "liste": [
     {
-     "titre": "L'Hirondelle Bike Shop, 103 rue Blomet (15e)",
-     "texte": "référencé revendeur State Bicycle à Paris, single speed et occasion. Horaires à vérifier avant d'y aller."
+     "titre": "Pas de boutique State à Paris",
+     "texte": "L'Hirondelle Bike Shop (rue Blomet, 15e), longtemps l'adresse fixie du quartier, n'a plus aucune trace en ligne depuis 2024 : considère-la fermée jusqu'à preuve du contraire. State se commande sur statebicycle.com."
     },
     {
      "titre": "En Selle Marcel, 40 rue Tiquetonne (2e)",
@@ -428,12 +428,12 @@
    "accroche": "Tes réponses lèvent le contre-argument : transport principal, vélo dedans.",
    "paras": [
     "Un neuf à 800 € se justifie quand le vélo roule tous les jours et dort dans ta chambre ou ton hall. Le vrai poste qui reste, c'est l'antivol : compte 179 € de plus pour le Litelok X1, ou prends un vélo moins cher pour tout tenir dans 800 €.",
-    "Mon ordre : State 6061 Black Label v3 (≈ 800 €, 8,3 kg, le plus beau, passe des pneus jusqu'à 38 mm pour les pavés, à essayer chez L'Hirondelle), FabricBike Aero (699,99 €, 7,95 kg, le plus léger), Santafixie Raval (589 €, 9,5 kg, le plus sage : avec le X1, tu restes sous 800 €)."
+    "Mon ordre : State 6061 Black Label v3 (≈ 800 €, 8,3 kg, le plus beau, passe des pneus jusqu'à 38 mm pour les pavés, commandé en ligne), FabricBike Aero (699,99 €, 7,95 kg, le plus léger), Santafixie Raval (589 €, 9,5 kg, le plus sage : avec le X1, tu restes sous 800 €)."
    ],
    "etapes": [
     {
      "titre": "Essaie une taille",
-     "texte": "Chez L'Hirondelle (State) ou En Selle Marcel, même si tu commandes ailleurs."
+     "texte": "Chez En Selle Marcel ou n'importe quel vélociste : un fixie se choisit à la taille comme un vélo de route."
     },
     {
      "titre": "Vélo et antivol le même jour",
